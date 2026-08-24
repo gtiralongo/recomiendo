@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+serviceAccountKey.json
+data/
+*.db
+node_modules/
+.DS_Store
+firebase-debug.log
